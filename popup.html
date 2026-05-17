@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <style>
+      .canal,.main,.sidebar,body{display:flex}body,textarea{font-family:"Segoe UI",sans-serif}.dc-card,body{overflow:hidden}.btn-gh,.btn-primary,.canal{cursor:pointer}Minified CSS Source map Restructure Beautify *,Original CSS Beautify *{margin:0;padding:0;box-sizing:border-box}body{width:650px;height:400px;background-color:#202225;border-radius:12px}.main{flex:1;flex-direction:column}.main,.panel{flex-direction:column;flex:1}textarea{flex:1;resize:none}.btn-gh,.dc-card-avatar-placeholder{display:flex;align-items:center;justify-content:center}.sidebar{width:200px;background-color:#2f3136;flex-direction:column;padding:12px 8px;gap:2px;flex-shrink:0}.sidebar-title{color:#8e9297;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;padding:4px 8px 10px}.canal{align-items:center;gap:8px;padding:7px 10px;border-radius:6px;color:#8e9297;font-size:14px;user-select:none}.canal.active,.canal:hover,textarea{background-color:#393c43;color:#dcddde}.canal.active{color:#fff}.canal .icon{font-size:15px;flex-shrink:0}.sidebar-divider{border:0;border-top:1px solid #40444b;margin:8px 4px}.main{background-color:#36393f}.panel{display:none;padding:20px 16px 16px;gap:12px}.about-box,.panel.active{display:flex}.panel-title{color:#fff;font-size:15px;font-weight:600;padding-bottom:10px;border-bottom:1px solid #202225}textarea{flex:1;background-color:#40444b;border:0;border-radius:8px;padding:12px;font-size:14px;resize:none;outline:0;line-height:1.5}textarea::placeholder{color:#72767d}textarea:focus{box-shadow:0 0 0 2px #5865f2}.btn-primary{padding:10px;background-color:#5865f2;color:#fff;border:0;border-radius:6px;font-size:14px;font-weight:600}.btn-primary:hover{background-color:#4752c4}.about-box{background-color:#2f3136;border-radius:8px;padding:16px;flex-direction:column;gap:10px}.about-name{color:#fff;font-size:16px;font-weight:700}.about-desc{color:#b9bbbe;font-size:13px;line-height:1.6}.about-tag{display:inline-block;background-color:#5865f2;color:#fff;font-size:11px;font-weight:600;padding:3px 8px;border-radius:4px;width:fit-content}.dc-card{background-color:#18191c;border-radius:10px;width:100%}.dc-card-banner{height:60px;background:linear-gradient(135deg,#5865f2,#eb459e)}.dc-card-body{padding:0 16px 16px;position:relative}.dc-card-avatar,.dc-card-avatar-placeholder{width:70px;height:70px;border-radius:50%;border:5px solid #18191c;position:absolute;top:-35px;left:16px}.dc-card-avatar{object-fit:cover;background-color:#5865f2;object-fit:cover}.dc-card-avatar-placeholder{background-color:#40444b;display:flex;align-items:center;justify-content:center;color:#8e9297;font-size:22px}.dc-card-info{padding-top:44px;display:flex;flex-direction:column;gap:6px}.dc-card-username{color:#fff;font-size:18px;font-weight:700}.dc-card-bio,.dc-card-handle{color:#b9bbbe;font-size:13px}.dc-card-bio{line-height:1.5;margin-top:4px}.dc-card-divider{border:0;border-top:1px solid #2f3136;margin:10px 0}.btn-gh{width:100%;padding:9px;background-color:#238636;color:#fff;border:0;border-radius:6px;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}.btn-gh:hover{background-color:#2ea043}.loading-text{color:#8e9297;font-size:13px;text-align:center;margin-top:20px}
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-title">Menu</div>
+        <div class="canal active" data-panel="inyector">
+            <span class="icon">💉</span> Inyector
+        </div>
+        <hr class="sidebar-divider">
+        <div class="canal" data-panel="about">
+            <span class="icon">ℹ️</span> About
+        </div>
+        <div class="canal" data-panel="creditos">
+            <span class="icon">👤</span> Creditos
+        </div>
+    </div>
+
+    <div class="main">
+
+        <!-- Panel: Inyector -->
+        <div class="panel active" id="panel-inyector">
+            <div class="panel-title">💉 Inyector</div>
+
+            <div style="display: flex; flex-direction: column; gap: 6px; flex: 1;">
+                <label
+                    style="color: #8E9297; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em;">Token</label>
+                <textarea id="input-token" placeholder="Pega tu token aca..."></textarea>
+            </div>
+
+            <button class="btn-primary" id="btn-inyectar">Inyectar</button>
+        </div>
+
+        <!-- Panel: About -->
+        <div class="panel" id="panel-about">
+            <div class="panel-title">ℹ️ About</div>
+            <div class="about-box">
+                <div class="about-name">🔧 Token Injector</div>
+                <span class="about-tag">v1.0.0</span>
+                <div class="about-desc">
+                    Extension para automatizar el login mediante inyeccion de tokens de autenticacion directamente en el
+                    formulario de la pagina.<br><br>
+                    Util para testing de flujos de autenticacion, evitar logins manuales repetitivos en entornos de
+                    desarrollo, y automatizar acciones post-login en aplicaciones web.
+                </div>
+                <div class="about-desc" style="color: #72767D; font-size: 12px;">⚠️ Solo para uso en entornos de
+                    desarrollo y testing propios.</div>
+            </div>
+        </div>
+
+        <!-- Panel: Creditos -->
+        <div class="panel" id="panel-creditos">
+            <div class="panel-title">👤 Creditos</div>
+            <div id="gh-card-container">
+                <div class="loading-text">Cargando perfil...</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
